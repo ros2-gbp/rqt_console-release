@@ -1,6 +1,6 @@
 <package format="2">
   <name>rqt_console</name>
-  <version>3.0.3</version>
+  <version>3.0.4</version>
   <description>rqt_console provides a GUI plugin for displaying and filtering ROS messages.</description>
 
   <maintainer email="dharini@openrobotics.org">Dharini Dutia</maintainer>
@@ -11,7 +11,7 @@
 
   <license>BSD</license>
 
-  <url type="website">http://wiki.ros.org/rqt_console</url>
+  <url type="website">https://docs.ros.org/en/rolling/p/rqt_console/</url>
   <url type="repository">https://github.com/ros-visualization/rqt_console</url>
   <url type="bugtracker">https://github.com/ros-visualization/rqt_console/issues</url>
 
@@ -34,5 +34,6 @@
     <architecture_independent/>
     <build_type>ament_python</build_type>
     <rqt_gui plugin="${prefix}/plugin.xml"/>
+    <rosdoc2>rosdoc2.yaml</rosdoc2>
   </export>
 </package>
